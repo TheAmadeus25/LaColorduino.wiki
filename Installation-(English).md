@@ -5,3 +5,4 @@
 - Arduino IDE for Colorduino Version: 1.6.0 (zip-file)
 
 Visit the [Homepage](https://www.arduino.cc/en/Main/Software) and go to Software -> Downloads.
+![](https://github.com/TheAmadeus25/LaColorduino/blob/master/WikiFiles/1-git.png)
