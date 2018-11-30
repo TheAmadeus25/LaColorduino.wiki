@@ -33,6 +33,19 @@ Don't forget to unzip 1.6.0 in a location you want but not in the same direction
 ![](https://github.com/TheAmadeus25/LaColorduino/blob/master/WikiFiles/6.PNG)
 
 ***
-If the installation is completed, you can start both to test if everything works well.
+If the installation is completed, you can start to test if everything works well.
 
-![](![](https://github.com/TheAmadeus25/LaColorduino/blob/master/WikiFiles/11x.PNG))
+![](https://github.com/TheAmadeus25/LaColorduino/blob/master/WikiFiles/11x.PNG)
+***
+# Settings
+It's necessary for our project and it can help to read the code.
+Just open Data -> Setting (or similar)
+
+![](https://github.com/TheAmadeus25/LaColorduino/blob/master/WikiFiles/12.1.PNG)
+
+Personal, I prefer those settings
+
+![](https://github.com/TheAmadeus25/LaColorduino/blob/master/WikiFiles/12.2.PNG)
+***
+# Libraries
+We need a bunch of libraries to get our Smartwatch to work. The easiest and most reliable way to do this is, by using the download-manager inside the IDE.
