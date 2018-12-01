@@ -92,4 +92,32 @@ Plug your board via the built-in USB port to your Computer and wait until the dr
 | A big rectangular one  | LoLin etc.        | Yes | [CH34X](https://kig.re/2014/12/31/how-to-use-arduino-nano-mini-pro-with-CH340G-on-mac-osx-yosemite.html) |
 | A little squar one     | Silicon Labs      | No  | [CP210X](https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers) |
 
+Left LoLin, right Silicon Labs. [Photo Source](https://blog.opendatalab.de/codeforbuga/2016/07/02/arduino-ide-mit-nodemcu-esp8266)
+
+![](https://github.com/TheAmadeus25/LaColorduino/blob/master/WikiFiles/nodemcu_compare1.jpg)
+
+![](https://github.com/TheAmadeus25/LaColorduino/blob/master/WikiFiles/nodemcu_compare2.jpg)
+***
+After plug-in, choose the port in Arduino IDE. If you're not sure which port you ESP8266 is taking for, just search/open on Windows "Device-Manager" und look for "...(COM & LPT)". They should something like "CP210X" or "CH34X" listed with port number.
+***
+In Arduino IDE go to **Data → Examples → 01.Basics → Blink**
+
+Now upload this sourcecode to your ESP8266, wait a little bit and than a Blue LED should be flashing now.
+If yes, well... your Device is working.
+***
+Now, go to **Data → Examples → ArduinoOTA → BasicOTA**
+
+| Sourcecode line | Change Variable...                       | ...to something                           |
+| :-------------: | :--------------------------------------- | :---------------------------------------- |
+| 6               | `const char* ssid = ...;`                | SSID of your WiFi-/MiFi-Router            |
+| 7               | `const char* password = ...;`            | SSID of your WiFi-/MiFi-Router            |
+| 24              | `//ArduinoOTA.setHostname("myesp8266");` | `ArduinoOTA.setHostname("LaColorduino");` |
+
+Press Upload and wait.
+
+***
+
+
+
+
 
