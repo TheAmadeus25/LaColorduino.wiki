@@ -39,7 +39,7 @@ If the installation is completed, you can start to test if everything works well
 ***
 # Settings
 It's necessary for our project.
-Just open **Data → Setting** (or similar)
+Just open in **1.8.7**, **Data → Setting** (or similar)
 
 ![](https://github.com/TheAmadeus25/LaColorduino/blob/master/WikiFiles/12.1-git.PNG)
 
@@ -51,8 +51,45 @@ Personal, I prefer those Settings, too.
 
 ![](https://github.com/TheAmadeus25/LaColorduino/blob/master/WikiFiles/12.2-git.PNG)
 ***
-# Libraries
+# Board Manager
 We need a bunch of libraries to get our Smartwatch to work. The easiest and most reliable way to do this is, by using the download-manager inside the IDE.
-Just click Tool -> Board:xxx -> Board Manager
+Just click **Tool → Board:xxx → Board Manager**
 
-![](LaColorduino/WikiFiles/13.1-git.PNG)
+![](https://github.com/TheAmadeus25/LaColorduino/blob/master/WikiFiles/13.1-git.PNG)
+***
+Download and install following board
+
+| Library | Team/Programmer   | Version |
+| ------- | :---------------: | :-----: |
+| esp8266 | [ESP8266 Community](https://github.com/esp8266) | 2.4.1   |
+
+![](https://github.com/TheAmadeus25/LaColorduino/blob/master/WikiFiles/13.2.PNG)
+
+**Note! Don't use 2.4.0 or 2.4.2! Both are bugged at the moment.**
+***
+# Prepare ESP8266-XX
+After that, let's adjust our board in Arduino IDE.
+
+| Setting       | Select                       | Note                                                   |
+| :------------ | :--------------------------- | :----------------------------------------------------- |
+| Board         | NodeMCU 1.0 (ESP-12E Module) | Use your board. Not sure if it works on other, too     |
+| Upload Speed  | 512000                       | 921600 unstable while upload. 115200 takes minutes     |
+| CPU Frequency | 160 MHz                      | 80Mhz seems fast enough, too                           |
+| Flash Size    | 4M (1M SPIFFS)               | 4MB = 3MB for Flash + 1MB for Website                  |
+| Debug port    | Disabled                     | ATM, I don't know how to use it on other RX/TX Port    |
+| Debug Level   | None                         | No Debug port equals No Debug Level                    |
+| lwIP Variant  | v2 Higher Bandwidth          | Srsl, I don't know what it does 💯%                    |
+| Erase Flash   | Only Sketch                  | For the first flash select **All Flash Content**       |
+| Port          | IP of your ESP8266-XX        | For the first use, select **COM X** of the ESP8266-XX  |
+
+![](https://github.com/TheAmadeus25/LaColorduino/blob/master/WikiFiles/13.22.PNG)
+***
+Plug your board via the built-in USB port to your Computer and wait until the driver is installed. If you get an error something like no driver avaible, you need to download one from the Internet.
+**Note! There are two kind of driver for ESP8266 NodeMCU!**
+
+| Chipsize near USB Port | Company           |Clone| Driver   |
+| :--------------------- | :---------------- | :-: | :------- |
+| A big rectangular one  | LoLin etc.        | Yes | [CH34X](https://kig.re/2014/12/31/how-to-use-arduino-nano-mini-pro-with-CH340G-on-mac-osx-yosemite.html) |
+| A little squar one     | Silicon Labs      | No  | [CP210X](https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers) |
+
+
