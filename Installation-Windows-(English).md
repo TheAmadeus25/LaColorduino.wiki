@@ -2,7 +2,7 @@
 **NOTE! For programming you will need TWO different version of Arduino IDE!**
 ***
 Visit the [Homepage](https://www.arduino.cc/en/Main/Software) and go to Software -> 
-[Downloads](https://www.arduino.cc/en/Main/Software).
+[Downloads](https://www.arduino.cc/en/Main/Software). Don't use the Windows-Store Version. It doesn't include Python for OTA (Over-the-Air update).
 
 ![](https://github.com/TheAmadeus25/LaColorduino/blob/master/WikiFiles/1-git.png)
 ***
