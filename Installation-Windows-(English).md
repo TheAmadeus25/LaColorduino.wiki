@@ -1,3 +1,6 @@
+[Arduino IDE](https://github.com/TheAmadeus25/LaColorduino/wiki/Installation-Windows-%28English%29/_edit#arduino-ide)
+
+***
 # Arduino IDE
 **NOTE! For programming you will need TWO different version of Arduino IDE!**
 ***
@@ -113,11 +116,40 @@ Now, go to **Data → Examples → ArduinoOTA → BasicOTA**
 | 7               | `const char* password = ...;`            | SSID of your WiFi-/MiFi-Router            |
 | 24              | `//ArduinoOTA.setHostname("myesp8266");` | `ArduinoOTA.setHostname("LaColorduino");` |
 
-Press Upload and wait.
+Press Upload and wait (it will take more time than with AVR). After that, remove your device from you computer and plug it to your USB-Powersuply.
+In Arduino IDE **Tool → Port** they should be something like **LaColorduino-XXX.XXX.XXX.XXX** _(Name-IPAdress)_
+
+If yes, you achived the most buggy thing in Arduino/ESP world.
+
+If no, maybe you need to restart your Arduino IDE, maybe check your Firewall, maybe you need to install [Bonjour Browser](https://hobbyistsoftware.com/bonjourbrowser) or similar. At this point I can't help you at the moment. I have this problem often (on Windows ofc.) but sometimes it shows directly after starting, sometimes not. I guess you need to Google it this problem until I find a way, which works always for everybody. Maybe somebody of you can make a note for me :)
 
 ***
 
+# Library Manager
 
+Go to **Sketch → Library → Manage Library** (Don't know the real words of them)
 
+![](https://github.com/TheAmadeus25/LaColorduino/blob/master/WikiFiles/13.4.PNG)
+***
+Now install all of them
+
+| Library                 | Team/Programmer   | Version |
+| ----------------------- | :---------------: | :-----: |
+| Adafruit ADS1X15        | Adafruit          | 1.0.0   |
+| Adafruit BME280 Library | Adafruit          | 1.0.7   |
+| Adafruit Unified Sensor | Adafruit          | 1.0.2   |
+| ArduinoJson             | Benoit Blanchon   | 5.13.2  |
+| Json Streaming Parser   | Daniel Eichhorn   | 1.0.5   |
+| CoinMarketCapApi        | Brian Lough       | 1.1.0   |
+| FacebookApi             | Brian Lough       | 1.0.0   |
+| TwitterApi              | Brian Lough       | 1.0.0   |
+| YouTubeApi              | Brian Lough       | 1.1.0   |
+| Time                    | Michael Margolis  | 1.5.0   |
+
+The next library isn't avabile there. You need it to Download HERE on Github.
+
+| Library                 | Team/Programmer   | Version |
+| OpenWeatherMap          | -/-               | -/-     |
+| Colorduino              | -/-               | -/-     |
 
 
