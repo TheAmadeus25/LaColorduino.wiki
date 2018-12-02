@@ -40,19 +40,6 @@ If the installation is completed, you can start to test if everything works well
 
 ![](https://github.com/TheAmadeus25/LaColorduino/blob/master/WikiFiles/11x.PNG)
 ***
-# Settings
-It's necessary for our project.
-Just open in **1.8.7**, **Data → Setting** (or similar)
-
-![](https://github.com/TheAmadeus25/LaColorduino/blob/master/WikiFiles/12.1-git.PNG)
-
-At _Additional Board_ we are add following source for ESP8266-XX:
-
-**`http://arduino.esp8266.com/stable/package_esp8266com_index.json`**
-
-Personal, I prefer those Settings, too.
-
-![](https://github.com/TheAmadeus25/LaColorduino/blob/master/WikiFiles/12.2-git.PNG)
 ***
 # Board Manager
 We need a bunch of libraries to get our Smartwatch to work. The easiest and most reliable way to do this is, by using the download-manager inside the IDE.
