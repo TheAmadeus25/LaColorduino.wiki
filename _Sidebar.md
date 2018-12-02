@@ -1,14 +1,14 @@
-**Important**
+**[Important](https://github.com/TheAmadeus25/LaColorduino/wiki)**
 
 **Wichtig**
-
+***
 **Get Started (English)**
 - **Installation (Windows)**
-  - **Arduino IDE**
-  - **Setting**
-  - **Board Manager**
-  - **Prepare ESP8266**
-  - **Library Manager**
+  - **[Arduino IDE](https://github.com/TheAmadeus25/LaColorduino/wiki/Installation-Windows-(English))**
+  - **[Setting](https://github.com/TheAmadeus25/LaColorduino/wiki/Setting)**
+  - **[Board Manager](https://github.com/TheAmadeus25/LaColorduino/wiki/Board-Manager)**
+  - **[Prepare ESP8266](https://github.com/TheAmadeus25/LaColorduino/wiki/Prepare-ESP8266)**
+  - **[Library Manager](https://github.com/TheAmadeus25/LaColorduino/wiki/Library-Manager)**
 ***
 **Los legen (Deutsch)**
 - **Installation (Windows)**
