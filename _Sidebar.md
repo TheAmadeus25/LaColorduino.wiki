@@ -1,4 +1,4 @@
-# Important
+**Important**
 
-# Get Started
-- ## Arduino IDE
+**Get Started**
+- **Arduino IDE**
