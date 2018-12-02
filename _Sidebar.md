@@ -2,7 +2,7 @@
 
 **Wichtig**
 ***
-**Get Started (English)**
+### **Get Started (English)**
 - **Installation (Windows)**
   - **[Arduino IDE](https://github.com/TheAmadeus25/LaColorduino/wiki/Installation-Windows-(English))**
   - **[Setting](https://github.com/TheAmadeus25/LaColorduino/wiki/Setting)**
@@ -10,7 +10,7 @@
   - **[Prepare ESP8266](https://github.com/TheAmadeus25/LaColorduino/wiki/Prepare-ESP8266)**
   - **[Library Manager](https://github.com/TheAmadeus25/LaColorduino/wiki/Library-Manager)**
 ***
-**Los legen (Deutsch)**
+### **Los legen (Deutsch)**
 - **Installation (Windows)**
   - **Arduino IDE**
   - **Einstellung**
