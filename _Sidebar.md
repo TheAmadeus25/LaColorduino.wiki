@@ -7,7 +7,7 @@
   - **Arduino IDE**
   - **Setting**
   - **Board Manager**
-  - **Prepare ESP8266-XX**
+  - **Prepare ESP8266**
   - **Library Manager**
 ***
 **Los legen (Deutsch)**
@@ -15,5 +15,5 @@
   - **Arduino IDE**
   - **Einstellung**
   - **Boardverwalter**
-  - **Vorbereitung ESP8266-XX**
+  - **Vorbereitung ESP8266**
   - **Bibliothekverwaltung**
