@@ -1,16 +1,16 @@
 # Arduino IDE
-**NOTE! For programming you will need TWO different version of Arduino IDE!**
+**HINWEIS! Für's programmieren werden ZWEI verschiedenen Version des Arduino IDE benötigt!**
 ***
-Visit the **[Homepage](https://www.arduino.cc/en/Main/Software)** and go to **Software → 
-[Downloads](https://www.arduino.cc/en/Main/Software)**. Don't use the Windows-Store Version. It doesn't include Python for OTA (Over-the-Air update) and it's not compatible with some feature we will use later.
+Besuche die **[Homepage](https://www.arduino.cc/en/Main/Software)** und geh zu **Software → 
+[Downloads](https://www.arduino.cc/en/Main/Software)**. Benutze nicht die Windows-Store Version, da dieser nicht den nötigen Python installer beinhaltet, welches für das OTA (Over-the-Air update) wichtig ist. Teilweise ist dieser auch nicht mit bestimmten Erweiterungen kompatibel, welches wir später hinzufügen werden.
 
 ![](https://github.com/TheAmadeus25/LaColorduino/blob/master/WikiFiles/1-git.png)
 ***
-If there is a newer version released, just scroll down until **Previous Releases → [previous version of the current release](https://www.arduino.cc/en/Main/OldSoftwareReleases#previous)**
+Falls bereits eine neuere Version veröffentlich wurden ist, scroll einfach weiter runter bis **Previous Releases → [previous version of the current release](https://www.arduino.cc/en/Main/OldSoftwareReleases#previous)** und lade dort die nötigen Versionen.
 
 ![](https://github.com/TheAmadeus25/LaColorduino/blob/master/WikiFiles/7.PNG)
 ***
-Now, you need to download two files/software:
+Als nächstes müssen folgende Versionen gedwonloadet werden:
 
 | Version       | Type          | Purpose       |
 | :-----------: | :-----------: | ------------- |
@@ -19,8 +19,9 @@ Now, you need to download two files/software:
 
 ![](https://github.com/TheAmadeus25/LaColorduino/blob/master/WikiFiles/8-git.PNG)
 ***
-After Downloading, just install **1.8.7** and accept everything.
-Don't forget to unzip **1.6.0** in a location you want but not in the same direction of **1.8.7**!
+Nach dem Downloaden, installier die Version **1.8.7** und akzeptiere alles.
+
+Entpacke die Zip-Datei mit der Version **1.6.0** an einen Ort deiner Wahl, allerdings nicht im gleichen wie **1.8.7**!
 
 ![](https://github.com/TheAmadeus25/LaColorduino/blob/master/WikiFiles/2.PNG)
 
@@ -33,6 +34,6 @@ Don't forget to unzip **1.6.0** in a location you want but not in the same direc
 ![](https://github.com/TheAmadeus25/LaColorduino/blob/master/WikiFiles/6.PNG)
 
 ***
-If the installation is completed, you can start to test if everything works well.
+Nach dem die Installation abgeschlossen ist, starte beide Arduino IDE testweise.
 
 ![](https://github.com/TheAmadeus25/LaColorduino/blob/master/WikiFiles/11x.PNG)
