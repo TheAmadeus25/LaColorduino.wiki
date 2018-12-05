@@ -9,6 +9,7 @@
   - **[Board Manager](https://github.com/TheAmadeus25/LaColorduino/wiki/Board-Manager)**
   - **[Prepare ESP8266](https://github.com/TheAmadeus25/LaColorduino/wiki/Prepare-ESP8266)**
   - **[Library Manager](https://github.com/TheAmadeus25/LaColorduino/wiki/Library-Manager)**
+- **Hardware**
 ***
 ### **Los legen (Deutsch)**
 - **Installation (Windows)**
@@ -17,3 +18,4 @@
   - **Boardverwalter**
   - **Vorbereitung ESP8266**
   - **Bibliothekverwaltung**
+- **Hardware**
