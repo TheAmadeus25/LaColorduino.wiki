@@ -1,6 +1,6 @@
 **[Important](https://github.com/TheAmadeus25/LaColorduino/wiki)**
 
-**Wichtig**
+**[Wichtig](https://github.com/TheAmadeus25/LaColorduino/wiki/Home-(Deutsch))**
 ***
 ### **Get Started (English)**
 - **Installation (Windows)**
