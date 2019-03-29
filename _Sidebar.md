@@ -14,7 +14,7 @@
 ### **Los legen (Deutsch)**
 - **Installation (Windows)**
   - **[Arduino IDE](https://github.com/TheAmadeus25/LaColorduino/wiki/Arduino-IDE-(Deutsch))**
-  - **Einstellung**
+  - **[Einstellung](https://github.com/TheAmadeus25/LaColorduino/wiki/Einstellung)**
   - **Boardverwalter**
   - **Vorbereitung ESP8266**
   - **Bibliothekverwaltung**
