@@ -20,7 +20,7 @@ Now install all of them
 | TwitchApi               | Brian Lough       | 1.0.0   |
 | Time                    | Michael Margolis  | 1.5.0   |
 
-The next library isn't avabile there. You need it to Download HERE on Github.
+The next library isn't avabile there. You need it to Download **[HERE](https://github.com/TheAmadeus25/LaColorduino/tree/master/Library)** on Github.
 
 | Library                 | Team/Programmer   | Version |
 | ----------------------- | :---------------: | :-----: |
