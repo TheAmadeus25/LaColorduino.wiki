@@ -17,6 +17,7 @@ Now install all of them
 | FacebookApi             | Brian Lough       | 1.0.0   |
 | TwitterApi              | Brian Lough       | 1.0.0   |
 | YouTubeApi              | Brian Lough       | 1.1.0   |
+| TwitchApi               | Brian Lough       | 1.0.0   |
 | Time                    | Michael Margolis  | 1.5.0   |
 
 The next library isn't avabile there. You need it to Download HERE on Github.
