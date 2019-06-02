@@ -1,4 +1,4 @@
-# Boardverwalter
+# Bibliotheksverwaltung
 
 Gehe zu **Sketch → Bibliothek einbinden → Bibliotheken verwalten...**
 
