@@ -15,7 +15,7 @@
 - **Installation (Windows)**
   - **[Arduino IDE](https://github.com/TheAmadeus25/LaColorduino/wiki/Arduino-IDE-(Deutsch))**
   - **[Einstellung](https://github.com/TheAmadeus25/LaColorduino/wiki/Einstellung)**
-  - **Boardverwalter**
+  - **[Boardverwalter](https://github.com/TheAmadeus25/LaColorduino/wiki/Boardverwalter)**
   - **Vorbereitung ESP8266**
   - **Bibliothekverwaltung**
 - **Hardware**
