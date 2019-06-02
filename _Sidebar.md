@@ -10,6 +10,15 @@
   - **[Prepare ESP8266](https://github.com/TheAmadeus25/LaColorduino/wiki/Prepare-ESP8266)**
   - **[Library Manager](https://github.com/TheAmadeus25/LaColorduino/wiki/Library-Manager)**
 - **Hardware**
+  - **ESP8266**
+  - **ADS1X15**
+  - **BME 280**
+  - **Button**
+  - **LDR**
+  - **Resistor**
+  - **Circuit Board**
+  - **Messing Spacer**
+  - **Power-Supply**
 ***
 ### **Los legen (Deutsch)**
 - **Installation (Windows)**
