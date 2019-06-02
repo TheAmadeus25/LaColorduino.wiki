@@ -19,6 +19,9 @@
   - **Circuit Board**
   - **Messing Spacer**
   - **Power-Supply**
+- **Upload**
+  - **ESP8266**
+  - **Colorduino**
 ***
 ### **Los legen (Deutsch)**
 - **Installation (Windows)**
@@ -28,3 +31,15 @@
   - **Vorbereitung ESP8266**
   - **[Bibliothekverwaltung](https://github.com/TheAmadeus25/LaColorduino/wiki/Bibliotheksverwaltung)**
 - **Hardware**
+  - **ESP8266**
+  - **ADS1X15**
+  - **BME 280**
+  - **Tasten**
+  - **Fotowiderstand**
+  - **Widerstand**
+  - **Platine**
+  - **Verschraubungen**
+  - **Netzteil**
+- **Hochladen**
+  - **ESP8266**
+  - **Colorduino**
