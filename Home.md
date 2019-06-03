@@ -2,6 +2,8 @@ Welcome to the LaColorduino wiki!
 
 **❗ Before you start, read the Wiki! You need two different version of Arduino IDE at the moment!**
 
+**❗❗ Wiki Update coming soon. I'll add an how-to Install thing ❗❗**
+
 ***
 
 [![English](https://github.com/TheAmadeus25/LaColorduino/blob/master/WikiFiles/Englisch.png)](https://github.com/TheAmadeus25/LaColorduino/wiki)
