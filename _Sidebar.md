@@ -11,14 +11,22 @@
   - **[Library Manager](https://github.com/TheAmadeus25/LaColorduino/wiki/Library-Manager)**
 - **Hardware**
   - **ESP8266**
+  - **Colorduino**
   - **ADS1X15**
   - **BME 280**
   - **Button**
   - **LDR**
   - **Resistor**
+  - **CP2102**
   - **Circuit Board**
   - **Messing Spacer**
   - **Power-Supply**
+- **API Key**
+  - **WiFi**
+  - **YouTube**
+  - **Openweather**
+  - **Twitch**
+  - **Twitter**
 - **Upload**
   - **ESP8266**
   - **Colorduino**
@@ -32,14 +40,22 @@
   - **[Bibliothekverwaltung](https://github.com/TheAmadeus25/LaColorduino/wiki/Bibliotheksverwaltung)**
 - **Hardware**
   - **ESP8266**
+  - **Colorduino**
   - **ADS1X15**
   - **BME 280**
   - **Tasten**
   - **Fotowiderstand**
   - **Widerstand**
+  - **CP2102**
   - **Platine**
   - **Verschraubungen**
   - **Netzteil**
+- **API Schlüssel**
+  - **WiFi**
+  - **YouTube**
+  - **Openweather**
+  - **Twitch**
+  - **Twitter**
 - **Hochladen**
   - **ESP8266**
   - **Colorduino**
