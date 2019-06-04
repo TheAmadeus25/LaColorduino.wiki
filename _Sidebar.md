@@ -36,6 +36,7 @@
   - **Calibration**
   - **[ESP8266](https://github.com/TheAmadeus25/LaColorduino/wiki/Upload-to-ESP8266)**
   - **Colorduino**
+- **Troubleshooting**
 ***
 ### **Los legen (Deutsch)**
 - **Installation (Windows)**
@@ -71,3 +72,4 @@
   - **Kalibrieren**
   - **ESP8266**
   - **Colorduino**
+- **Fehlerbehebung**
