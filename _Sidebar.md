@@ -21,6 +21,11 @@
   - **Circuit Board**
   - **Messing Spacer**
   - **Power-Supply**
+- **Connection**
+  - **All**
+  - **ADS1X15**
+  - **CP2102**
+  - **Colorduino**
 - **API Key**
   - **WiFi**
   - **YouTube**
@@ -50,6 +55,11 @@
   - **Platine**
   - **Verschraubungen**
   - **Netzteil**
+- **Schaltung**
+  - **Alles**
+  - **ADS1X15**
+  - **CP2102**
+  - **Colorduino**
 - **API Schlüssel**
   - **WiFi**
   - **YouTube**
