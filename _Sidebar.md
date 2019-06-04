@@ -33,6 +33,7 @@
   - **Twitch**
   - **Twitter**
 - **Upload**
+  - **Calibration**
   - **ESP8266**
   - **Colorduino**
 ***
@@ -67,5 +68,6 @@
   - **Twitch**
   - **Twitter**
 - **Hochladen**
+  - **Kalibrieren**
   - **ESP8266**
   - **Colorduino**
