@@ -34,7 +34,7 @@
   - **Twitter**
 - **Upload**
   - **Calibration**
-  - **ESP8266**
+  - **[ESP8266](https://github.com/TheAmadeus25/LaColorduino/wiki/Upload-to-ESP8266)**
   - **Colorduino**
 ***
 ### **Los legen (Deutsch)**
