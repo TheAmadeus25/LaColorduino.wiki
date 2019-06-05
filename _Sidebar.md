@@ -11,7 +11,7 @@
   - **[Library Manager](https://github.com/TheAmadeus25/LaColorduino/wiki/Library-Manager)**
 - **Hardware**
   - **ESP8266**
-  - **Colorduino**
+  - **[Colorduino](https://github.com/TheAmadeus25/LaColorduino/wiki/Colorduino)**
   - **ADS1X15**
   - **BME 280**
   - **Button**
