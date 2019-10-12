@@ -41,7 +41,7 @@ Now, go to **Data → Examples → ArduinoOTA → BasicOTA**
 | Sourcecode line | Change Variable...                       | ...to something                           |
 | :-------------: | :--------------------------------------- | :---------------------------------------- |
 | 6               | `const char* ssid = ...;`                | SSID of your WiFi-/MiFi-Router            |
-| 7               | `const char* password = ...;`            | SSID of your WiFi-/MiFi-Router            |
+| 7               | `const char* password = ...;`            | Password of your WiFi-/MiFi-Router        |
 | 24              | `//ArduinoOTA.setHostname("myesp8266");` | `ArduinoOTA.setHostname("LaColorduino");` |
 
 Press Upload and wait (it will take more time than with AVR). After that, remove your device from you computer and plug it to your USB-Powersuply.
