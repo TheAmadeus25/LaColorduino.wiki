@@ -50,3 +50,7 @@ In Arduino IDE **Tool → Port** they should be something like **LaColorduino-XX
 If yes, you achived the most buggy thing in Arduino/ESP world.
 
 If no, maybe you need to restart your Arduino IDE, maybe check your Firewall, maybe you need to install [Bonjour Browser](https://hobbyistsoftware.com/bonjourbrowser) or similar. At this point I can't help you at the moment. I have this problem often (on Windows ofc.) but sometimes it shows directly after starting, sometimes not. I guess you need to Google it this problem until I find a way, which works always for everybody. Maybe somebody of you can make a note for me :)
+
+***
+
+**[Next Page](https://github.com/TheAmadeus25/LaColorduino/wiki/Library-Manager)**
