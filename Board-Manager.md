@@ -12,4 +12,8 @@ Download and install following board
 
 ![](https://github.com/TheAmadeus25/LaColorduino/blob/master/WikiFiles/13.2.PNG)
 
-**Note! Don't use 2.4.0 or 2.4.2! Both are bugged at the moment.**
+**Note! Don't use 2.4.0, 2.4.2 or 2.6.3! All of them are bugged at the moment.**
+
+***
+
+**[Next Page](https://github.com/TheAmadeus25/LaColorduino/wiki/Prepare-ESP8266)**
