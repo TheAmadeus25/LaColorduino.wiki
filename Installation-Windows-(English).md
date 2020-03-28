@@ -36,3 +36,8 @@ Don't forget to unzip **1.6.0** in a location you want but not in the same direc
 If the installation is completed, you can start to test if everything works well.
 
 ![](https://github.com/TheAmadeus25/LaColorduino/blob/master/WikiFiles/11x.PNG)
+
+***
+If the installation is completed, you can start to test if everything works well.
+
+**[Next Page](https://github.com/TheAmadeus25/LaColorduino/wiki/Setting)**
