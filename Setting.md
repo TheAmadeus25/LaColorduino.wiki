@@ -11,3 +11,7 @@ At _Additional Board_ we are add following source for ESP8266-XX:
 Personal, I prefer those Settings, too.
 
 ![](https://github.com/TheAmadeus25/LaColorduino/blob/master/WikiFiles/12.2-git.PNG)
+
+***
+
+**[Next Page](https://github.com/TheAmadeus25/LaColorduino/wiki/Board-Manager)**
