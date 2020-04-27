@@ -1,4 +1,3 @@
-# Settings
 It's necessary for our project.
 Just open in **1.8.7**, **Data → Setting** (or similar)
 
