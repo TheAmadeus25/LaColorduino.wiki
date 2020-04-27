@@ -12,7 +12,7 @@
   - **Configuration**
 - **Upload**
   - **[ESP8266](https://github.com/TheAmadeus25/LaColorduino/wiki/Upload-to-ESP8266)**
-  - **Colorduino**
+  - **[Colorduino](https://github.com/TheAmadeus25/LaColorduino/wiki/Upload-to-Colorduino)**
   - **Calibration**
 - **Hardware**
   - **ESP8266**
