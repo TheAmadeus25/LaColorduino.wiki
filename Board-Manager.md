@@ -1,4 +1,3 @@
-# Board Manager
 We need a bunch of libraries to get our Smartwatch to work. The easiest and most reliable way to do this is, by using the download-manager inside the IDE.
 Just click **Tool → Board:xxx → Board Manager**
 
