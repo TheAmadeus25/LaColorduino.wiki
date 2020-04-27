@@ -9,6 +9,11 @@
   - **[Board Manager](https://github.com/TheAmadeus25/LaColorduino/wiki/Board-Manager)**
   - **[Prepare ESP8266](https://github.com/TheAmadeus25/LaColorduino/wiki/Prepare-ESP8266)**
   - **[Library Manager](https://github.com/TheAmadeus25/LaColorduino/wiki/Library-Manager)**
+  - **Configuration**
+- **Upload**
+  - **[ESP8266](https://github.com/TheAmadeus25/LaColorduino/wiki/Upload-to-ESP8266)**
+  - **Calibration**
+  - **Colorduino**
 - **Hardware**
   - **ESP8266**
   - **[Colorduino](https://github.com/TheAmadeus25/LaColorduino/wiki/Colorduino)**
@@ -32,10 +37,6 @@
   - **Openweather**
   - **Twitch**
   - **Twitter**
-- **Upload**
-  - **Calibration**
-  - **[ESP8266](https://github.com/TheAmadeus25/LaColorduino/wiki/Upload-to-ESP8266)**
-  - **Colorduino**
 - **Troubleshooting**
 ***
 ### **Los legen (Deutsch)**
