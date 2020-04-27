@@ -1,4 +1,3 @@
-# Prepare ESP8266-XX
 After that, let's adjust our board in Arduino IDE.
 
 | Setting       | Select                       | Note                                                   |
