@@ -9,6 +9,12 @@ Before you are starting, make sure you own following things:
 
 ***
 
+❗ **Note: There is something you need to know, to avoid any damage! Most of the Colorduino Shield has a little switch. It's important to switch it to _Terminal_. In this case it gets his power from these green jack instead of USB. That is important, because we use 6.5V-7.5V.**
+
+![](https://github.com/TheAmadeus25/LaColorduino/blob/master/Photos/Colorduino/IMG_1828-2.png?raw=true)
+
+***
+
 Connect the CP210X to the Colorduino:
 
 | CP210X  | Colorduino |
