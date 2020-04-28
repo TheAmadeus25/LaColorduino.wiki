@@ -1,10 +1,13 @@
 Before you are starting, make sure you own following things:
 * CP2102
 * Some Colorduino
+* _(AVRISP etc.)_
 
 ❗ **Note: Programming while using a CP210X isn't stable. Sometimes it failed flashing the Colorduino, which results of a corrupted bootloader! In this case it's impossible to repair it without using an AVRISP, USBtinyISP, or similar! Just in case buy one of them. You can find the full list inside of Arduino IDE**
 
 **Arduino IDE** → **Tool** → **Programmer**
+
+***
 
 Connect the CP210X to the Colorduino:
 
@@ -33,7 +36,7 @@ Now, click **Tool** → **Processor** and select **ATmega328/P**.
 At this point, I highly recommended **[Calibrate your Colorduino](https://github.com/TheAmadeus25/LaColorduino/wiki/Calibration-of-Colorduino)**! 
 
 ***
-In case of **A_LaColorduino_Icon**, just press upload and wait until it finished. You don't need to change anything inside the Source code.
+In case of **A_LaColorduino_Icon** or **B_Calibration**, just press upload and wait until it finished. You don't need to change anything inside the Source code.
 
 If you want to upload **A_LaColorduino**, you need change **[this line](https://github.com/TheAmadeus25/LaColorduino/blob/d8b1e57e33b64cf90534c031d10796a04fb258ba/Sourcecode%20(Alpha)/A_LaColorduino/A_LaColorduino.ino#L34)** before:
 
