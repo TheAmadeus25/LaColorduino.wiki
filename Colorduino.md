@@ -1,5 +1,3 @@
-# Colorduino
-
 ![Colorduino](https://raw.githubusercontent.com/TheAmadeus25/LaColorduino/master/Photos/Colorduino/IMG_E2070.JPG)
 _Left: Colorduino RGB 8x8 RGB Matrix (circle-dot) | Right: Colorduino 1.3 (it depends on manufacture / ❗ Terminal Header)_
 
@@ -12,7 +10,7 @@ Lemme say, you set `whiteBalVal = 63;` (no calibration/offset is same to all col
   * You need to set `whiteBalVal` properly for all R(ed), G(reen) and B(lue) base-color.
 * Some led looks different to each other.
   * Bad quality and hard to solve this problem for each led independently.
-So keep care where you buy this thing. For me, it took hours to calibrate all of them and only one is perfect.
+So keep care where you buy this thing. For me, it took hours to **[calibrate](https://github.com/TheAmadeus25/LaColorduino/wiki/Calibration-of-Colorduino)** all of them and only one is perfect.
 
 On the next photo you can see the difference between, calibrated and not calibrated at 100% WHITE. This one can solved with `whiteBalVal`.
 ![NoCalibration](https://raw.githubusercontent.com/TheAmadeus25/LaColorduino/master/Photos/Calibration/Not%20Calibrated.png)
