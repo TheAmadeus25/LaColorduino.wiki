@@ -43,4 +43,7 @@ TL;DR
 ***
 
 ## Colorduino Driver Shield
+
+![](https://github.com/TheAmadeus25/LaColorduino/blob/master/Photos/Colorduino/IMG_1828.jpg?raw=true)
+
 (empty)
