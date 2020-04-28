@@ -1,5 +1,3 @@
-# Upload to Colorduino
-
 Before you are starting, make sure you own following things:
 * CP2102
 * Some Colorduino
