@@ -17,6 +17,7 @@ Now install all of them
 | YouTubeApi              | [Brian Lough](https://github.com/witnessmenow)       | 1.1.0   |
 | TwitchApi               | [Brian Lough](https://github.com/witnessmenow)       | 1.0.0   |
 | Time                    | Michael Margolis  | 1.5.0   |
+| NTPClient               | Fabrice Weinberg  | 3.1.0   |
 
 The next library isn't avabile there. You need it to Download **[HERE](https://github.com/TheAmadeus25/LaColorduino/tree/master/Library)** on Github.
 
